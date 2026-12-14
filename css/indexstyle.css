@@ -1,0 +1,96 @@
+/*id选择器*/
+#content{
+    background-color:aliceblue;
+    height: 100%;
+    width:80%;
+    float:left;
+}
+
+#bibei{
+    background-color:#f0f6d7;height:30%;width:100%;float:left;
+}
+
+#daily{
+    background-color:azure;height:70%;width:100%;float:left;
+}
+
+#menu{
+    background-color:#f4f1e2;height:100%;width:20%;float:left;
+}
+
+/*通配符选择器*/
+*{
+    text-align:center;
+    font-family:宋体;
+}
+
+#pic{
+    box-shadow:10px 5px 5px #f4f1e2;
+    border-style:dotted;
+}
+
+h1{
+         font-family:宋体;
+         color:darkslategrey;
+      }
+      /*导航样式*/
+      nav{
+         width: 100%;
+         height: auto;
+         background-color: rgb(180, 192, 127);
+         display:flex;
+         justify-content: space-between;
+         align-items: center;
+      }
+      nav ul li{
+         float:left;
+         margin:10px;
+         padding:6px;
+      }
+
+      nav ul{
+       background-color: antiquewhite;
+         display:flex;
+         gap:150px;
+         float:left;
+         list-style: none;
+         margin-left:200px;
+         padding:0px;
+      }
+
+      nav form{
+         background-color: rgba(241, 209, 165, 0.74);
+
+         float:right;
+         margin-left:60px;
+         padding:10px;
+      }
+      nav form input{
+         width:150px;
+         padding:7px 10px;
+         box-sizing: border-box;
+      }
+      nav form button{
+         padding:7px 18px;
+      }
+      *{
+         text-align: center;
+      }
+
+/*主导航链接的状态*/
+      a:link{
+         text-decoration:none;
+         color:black
+      }
+
+      a:visited{
+         color:darkslategray;
+      }
+
+      a:hover{
+         color:rgb(82, 110, 110)
+      }
+
+      a:active{
+         outline: 2px solid slategrey;
+      }

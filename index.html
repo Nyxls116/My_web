@@ -2,40 +2,87 @@
 <html>
    <head>
      <title>古诗词网</title>
+     <link href="css/style.css" rel="stylesheet" type="text/css" />
+     <link href="css/indexstyle.css" rel="stylesheet" type="text/css" />
+     <style>
+      h1{
+         font-family:宋体;
+         color:darkslategrey;
+      }
+      
+      header{
+         background-color: rgb(226, 238, 207);
+         position: relative;
+      }
+
+      header p{
+         width:200px;
+         position:absolute;
+         left:20px;
+         top:20px
+      }
+
+      .help-button{
+         position:fixed;
+         bottom:100px;
+         right:250px;
+         width:100px;
+         height:100px;
+         border-radius:50%;
+         background-color:transparent;
+         background-image:url(assets/images/helper.png);
+         background-size:cover;
+         background-position:center;border:none;
+      }
+
+     </style>
    </head>
    <body>
-       <header>
-          <a href="/login.html"
-       </header>
-               <img src="assets/images/banner.jpg" width="1920px"height="500px"align="center"> 
-       <div align="center">
-           <nav aria-label="主导航">
-               <nav aria-label="主导航">
-                  <a href="/index.html">首页</a>
-                  <a href="tangshi.html" target"_self">唐诗</a>
-                  <a href="songci.html" target"_self">宋词</a>
-                  <a href="yuanqu.html">元曲</a>
-               </nav>
-           </nav>
-           <form action="#" method="get">
-               <input type="text" name="search" placeholder="请输入搜索内容">
-               <button type="submit">搜索</button>
-           </form>
-       </div>
+      <header>
+         <a href="/login.html"></a>
+         <img src="assets/images/banner.jpg" width="1920px"height="500px"> 
+         <p>
+            <a href="login.html">登录</a>/<a href="regeter.html">注册</a>
+         </p>
+         <button class="help-button"></button>
+      </header>
+       
+      <nav aria-label="主导航">
+         <ul>
+            <li><a href="/index.html">首页</a></li>
+            <li><a href="tangshi.html" target="_self">唐诗</a></li>
+            <li><a href="songci.html" target="_self">宋词</a></li>
+            <li><a href="yuanqu.html">元曲</a></li>
+         </ul>
+               
+         <form action="#" method="get">
+            <input type="text" name="search" placeholder="请输入搜索内容">
+            <button type="submit">搜索</button>
+         </form>
+      </nav>
        <main align="center">
           <div id="content" style="background-color:aliceblue;height:100%;width:80%;float:left;"align="center">
              <div id="daily" style="background-color:azure;height:70%;width:100%;float:left;"align="center">
+                  <h1 style="color:brown;font-family:'Courier New', Courier, monospace;">古诗必背50首</h1>
                   <h1>《鹿柴》</h1>
-                  <h2>王维</h2>
+                  <h2 class="author">王维</h2>
                   <p>空山不见人，但闻人语响。<br/>返景入深林，复照青苔上。<sup>[1]</sup></p>
 
-                  <h2>《如梦令》</h2>
-                  <h3>李清照<small><sup>[2]</sup></small></h3>
-                  <p>注释：<br/>1.这首诗</p>
+                  <h1>《如梦令》</h1>
+                  <h2 class="author">李清照<small><sup>[2]</sup></small></h2>
+                  <p>常记溪亭日暮，沉醉不知归路。兴尽晚回舟，误入藕花深处。<br/>争渡，争渡，惊起一滩鸥鹭。</p>
+
+                  <h1>《天净沙 秋思》</h1>
+                  <h2 class="author">马致远<small><sup>[3]</sup></small></h2>
+                  <p>枯藤老树昏鸦，小桥流水人家，古道西风瘦马。<br>夕阳西下，断肠人在天涯。</p>
+                  <p>注释：<br/>1.这首诗前两句以声衬静，后两句以光衬幽。</p>
                   <p>2.李清照是<b>宋代</b>婉约派诗人</p>
-                  <p>3.这首词。</p>
+                  <p>3.马致远被誉为“秋思之祖”，这首元曲表达一个飘零天涯的游子在秋天思念故乡的凄楚之情。</p>
+                  <p><br>4.天净沙:曲牌名。<br></p>
+                  <p>5.这首词。</p>
              </div>
              <div id="bibei" style="background-color:#f0f6d7;height:30%;width:100%;float:left;"align="center"></div>
+
               <table>
                   <caption>古诗必背50首</caption>
                   <tr>
@@ -130,7 +177,7 @@
             </ol>
           </div> 
       </main>
-      <footers>
+      <footer>
         <hr/>
         <p>联系方式：180********<br>地址：遂工院</p>
       </footer>
