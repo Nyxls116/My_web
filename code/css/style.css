@@ -1,0 +1,23 @@
+/*正文样式*/
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:rgb(45, 38, 77) ;
+}
+
+/*古诗标题的样式*/
+h2{
+    font-family: fantasy;
+    color:rgb(52, 133, 133);
+}
+
+h3{
+    color:rgb(211, 117, 83);
+}
+
+footer{
+    clear:both;
+}
+
+.author::before{
+    content:"作者:";
+}
